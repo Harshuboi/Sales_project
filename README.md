@@ -1,4 +1,4 @@
-# Diwali Sales Data Analysis
+# Sales Data Analysis
 
 A Python data analysis project exploring customer shopping behavior and sales patterns using a Diwali sales dataset.
 
