@@ -1,4 +1,4 @@
-# Diwali Sales Data Analysis
+# Sales Data Analysis
 # Source: code extracted from the user's pasted notebook text.
 # Place sales_data (4).csv in the same directory as this script.
 
